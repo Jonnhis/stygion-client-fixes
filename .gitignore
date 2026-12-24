@@ -1,0 +1,6 @@
+handoff/
+logs/
+*.jar
+__pycache__/
+.DS_Store
+DISCORD.md

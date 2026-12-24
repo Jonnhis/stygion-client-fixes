@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="stygionclientfixes"
+version="1.0.0"
+displayName="Client Fixes for STYGION Aeronautics (unofficial)"
+description="Client-side performance fixes for the STYGION Aeronautics 1.4.0 modpack. Every fix can be switched off in config/stygionclientfixes.properties."
+displayTest="IGNORE_ALL_VERSION"
+[[mixins]]
+config="stygionclientfixes.mixins.json"
+[[dependencies.stygionclientfixes]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="CLIENT"

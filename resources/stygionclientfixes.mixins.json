@@ -1,0 +1,9 @@
+{
+  "required": false,
+  "minVersion": "0.8.7",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "local.stygionfix.Versions",
+  "package": "local.stygionfix.mixin",
+  "client": ["CoasterFix","ShopFix","RingFix","SpellFix","NitorFix","CloudFix","JadeFix","EmiFix","EmiListFix","SortFix","ShapeFix","FrameFix","LightloadFix","CrosshairFix","AtlasFix","SpriteFix","ImageFix","MenuFix","MapFix","CrosshairDrawFix","HighlightFix","SkyFix","SkyUseFix"],
+  "injectors": {"defaultRequire": 1}
+}
